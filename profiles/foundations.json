@@ -1,0 +1,21 @@
+{
+  "default": 1,
+  "topics": {
+    "Calculus": 2,
+    "Classification": 2,
+    "Classic ML": 2,
+    "Data Processing": 2,
+    "Evaluation Metrics": 3,
+    "Feature Engineering": 2,
+    "Linear Algebra": 2,
+    "Loss Functions": 2,
+    "Metrics & Evaluation": 3,
+    "MLOps": 2,
+    "Optimization": 2,
+    "Probability": 3,
+    "Probability and Statistics": 3,
+    "Regression": 2,
+    "Sampling": 3,
+    "Time Series": 3
+  }
+}

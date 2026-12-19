@@ -1,0 +1,26 @@
+{
+  "name": "Quant",
+  "profiles": {
+    "investment_research": {
+      "name": "Investment research",
+      "weight": 30,
+      "work": "Reconcile dated issuer and peer data, forecast drivers, and compare valuations against alternatives and downside scenarios.",
+      "title_signals": ["point in time feature join", "cumulative returns", "discounted cash flow", "exponential moving average"],
+      "supporting_topics": ["Data Processing", "Feature Engineering", "Regression", "Time Series"]
+    },
+    "portfolio_analysis": {
+      "name": "Portfolio analysis",
+      "weight": 35,
+      "work": "Explain portfolio performance and evaluate rebalances under risk, concentration, turnover, and cost constraints.",
+      "title_signals": ["covariance matrix", "cumulative returns", "rolling standard deviation", "principal component analysis", "pca projection", "constrained optimization", "drawdown", "tracking error"],
+      "supporting_topics": ["Data Processing", "Linear Algebra", "Optimization", "Probability and Statistics", "Time Series"]
+    },
+    "quant_research": {
+      "name": "Quantitative research",
+      "weight": 35,
+      "work": "Align lagged predictors and forward labels, test signals walk-forward, and quantify uncertainty and performance after costs.",
+      "title_signals": ["point in time feature join", "lag features", "time based split", "rolling mean", "rolling standard deviation", "cumulative returns", "bootstrap mean", "moving average", "autocorrelation", "differencing", "covariance matrix", "linear regression"],
+      "supporting_topics": ["Data Processing", "Feature Engineering", "Linear Algebra", "Optimization", "Probability and Statistics", "Regression", "Sampling", "Time Series"]
+    }
+  }
+}

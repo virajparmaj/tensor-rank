@@ -1,0 +1,26 @@
+{
+  "name": "Fintech",
+  "profiles": {
+    "fraud_ml": {
+      "name": "Fraud ML",
+      "weight": 40,
+      "work": "Score authorizations using available features. Calibrate rare-event probabilities and choose thresholds under a fixed review budget.",
+      "title_signals": ["point in time feature join", "time based split", "stratified", "roc curve", "roc auc", "auc roc", "area under roc", "area under the roc curve", "precision recall curve", "classification metrics", "compute accuracy precision recall f1", "confusion matrix", "calibration", "recalibrate", "precision constraint", "class weights"],
+      "supporting_topics": ["Classification", "Classic ML", "Data Processing", "Feature Engineering", "Metrics & Evaluation", "MLOps", "Sampling", "Time Series"]
+    },
+    "credit_risk": {
+      "name": "Credit risk",
+      "weight": 35,
+      "work": "Estimate default risk from application-time data. Test discrimination and calibration on later, mature loan cohorts.",
+      "title_signals": ["point in time feature join", "time based split", "missing value", "missing values", "logistic regression", "roc curve", "roc auc", "auc roc", "area under roc", "area under the roc curve", "calibration", "recalibrate", "brier score"],
+      "supporting_topics": ["Classification", "Classic ML", "Data Processing", "Feature Engineering", "Metrics & Evaluation", "MLOps", "Regression", "Time Series"]
+    },
+    "loan_monitoring": {
+      "name": "Loan monitoring",
+      "weight": 25,
+      "work": "Track loan performance by cohort and flag deterioration. Distinguish feature drift from changes in calibration or predictive performance.",
+      "title_signals": ["data drift detection", "retraining trigger", "train serving skew", "rolling mean", "rolling standard deviation", "time based split", "shadow deployment", "calibration", "recalibrate"],
+      "supporting_topics": ["Classification", "Data Processing", "Feature Engineering", "Metrics & Evaluation", "MLOps", "Time Series"]
+    }
+  }
+}
